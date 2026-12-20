@@ -22,4 +22,4 @@ Backend Developer focused on building scalable Java systems, microservices, and 
 #### Connect with me
 - **Email:** vivendrayav819@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/vivendra-yadav-835658172
-- **Scaler:** [Add your Scaler profile URL here]
+- **Scaler:**
