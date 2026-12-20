@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi, I'm Vivendra Yadav
 
-<!--
-**vivendra-yadav/vivendra-yadav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer focused on building scalable Java systems, microservices, and clean Low-Level Designs. Based in Lucknow, India.
 
-Here are some ideas to get you started:
+- **Currently working on:** Spring Boot microservices, concurrency control, and backend architecture.
+- **Problem Solving:** Solved 500+ DSA problems at Scaler Academy (top 10% cohort) with a 365-day streak.
+- **Background:** B.Sc (H) Physics from Delhi University (2021), specialized in Software Development at Scaler (2024).
+- **Certification:** Postman API Fundamentals Expert (2024).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack
+- **Languages & Core:** Java, SQL, OOP, SOLID Principles, Design Patterns, Multithreading, LLD
+- **Frameworks & Backend:** Spring Boot, Spring Data JPA, RESTful APIs, Microservices, OAuth 2.0, JUnit
+- **Data & Messaging:** MySQL, Redis, Apache Kafka
+- **Tools & Cloud:** Git, Maven, Postman, AWS (EBS), Stripe API
+
+#### Featured Projects
+- **[E-Commerce Microservices](#)** — Multi-service backend using Java, Spring Boot, MySQL, Redis caching, Kafka event-driven emails, Stripe payments, and OAuth 2.0, deployed on AWS EBS.
+- **[BookMyShow Clone](#)** — Ticket booking backend handling seat selection and reservation with Java synchronization and concurrency control to prevent overbooking.
+- **[Parking Lot System](#)** — Core LLD implementation covering vehicle entry, slot allocation, and exit workflows using design patterns.
+- **[Tic-Tac-Toe](https://github.com/vivendra-yadav/Tic-Tac-Toe)** — Configurable N×N console game in Java with O(1) win detection, Stack-based undo, and Strategy Pattern for bot moves.
+
+#### Connect with me
+- **Email:** vivendrayav819@gmail.com
+- **LinkedIn:** [Add your LinkedIn URL here]
+- **Scaler:** [Add your Scaler profile URL here]
