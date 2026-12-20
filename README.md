@@ -14,9 +14,9 @@ Backend Developer focused on building scalable Java systems, microservices, and 
 - **Tools & Cloud:** Git, Maven, Postman, AWS (EBS), Stripe API
 
 #### Featured Projects
-- **[E-Commerce Microservices](#)** — Multi-service backend using Java, Spring Boot, MySQL, Redis caching, Kafka event-driven emails, Stripe payments, and OAuth 2.0, deployed on AWS EBS.
-- **[BookMyShow Clone](#)** — Ticket booking backend handling seat selection and reservation with Java synchronization and concurrency control to prevent overbooking.
-- **[Parking Lot System](#)** — Core LLD implementation covering vehicle entry, slot allocation, and exit workflows using design patterns.
+- **[E-Commerce Microservices](https://github.com/vivendra-yadav/EcomProject)** — Multi-service backend using Java, Spring Boot, MySQL, Redis caching, Kafka event-driven emails, Stripe payments, and OAuth 2.0, deployed on AWS EBS.
+- **[BookMyShow Clone](https://github.com/vivendra-yadav/BMS)** — Ticket booking backend handling seat selection and reservation with Java synchronization and concurrency control to prevent overbooking.
+- **[Parking Lot System](https://github.com/vivendra-yadav/ParkingLot)** — Core LLD implementation covering vehicle entry, slot allocation, and exit workflows using design patterns.
 - **[Tic-Tac-Toe](https://github.com/vivendra-yadav/Tic-Tac-Toe)** — Configurable N×N console game in Java with O(1) win detection, Stack-based undo, and Strategy Pattern for bot moves.
 
 #### Connect with me
